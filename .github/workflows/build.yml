@@ -13,6 +13,11 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Prepare small OCR model assets
+        run: python scripts/prepare_ppocrv6_assets.py --profile small
       - run: chmod +x gradlew
       - run: ./gradlew --no-daemon --max-workers=2 :app:assembleSmallDebug :app:testSmallDebugUnitTest :app:assembleSmallDebugAndroidTest
       - uses: actions/upload-artifact@v4
@@ -41,6 +46,11 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Prepare small OCR model assets
+        run: python scripts/prepare_ppocrv6_assets.py --profile small
       - run: chmod +x gradlew
       - name: Enable KVM
         run: |
