@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "generatorVersion": "1.3.0",
+  "profile": "catalog",
+  "repository": "AutoJs6-Plugin-Paddle-OCR-PP-OCRv6",
+  "packages": [
+    "io.github.supermonster003.autojs6.plugin.paddleocr.v6.tiny",
+    "io.github.supermonster003.autojs6.plugin.paddleocr.v6.small",
+    "io.github.supermonster003.autojs6.plugin.paddleocr.v6.medium"
+  ],
+  "launcher": false,
+  "params": {
+    "sources": {
+      "day": "e979b9e67c81f3cebd6e9eb27439cc1b342cdac3fbc5500222f9357bedf19657",
+      "night": "e979b9e67c81f3cebd6e9eb27439cc1b342cdac3fbc5500222f9357bedf19657",
+      "alphaMode": "alpha"
+    },
+    "geometry": {
+      "mode": "preserve",
+      "scale": 1.0,
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    "day": {
+      "mode": "original",
+      "foreground": "#272727",
+      "brightness": 1.0,
+      "contrast": 1.0,
+      "gamma": 1.0,
+      "threshold": 128,
+      "invert": false
+    },
+    "night": {
+      "mode": "original",
+      "foreground": "#d8d8d8",
+      "brightness": 1.0,
+      "contrast": 1.0,
+      "gamma": 1.0,
+      "threshold": 128,
+      "invert": false
+    },
+    "backgrounds": {
+      "day": "transparent",
+      "night": "transparent"
+    }
+  },
+  "baseline": {
+    "params": {
+      "sources": {
+        "day": "e979b9e67c81f3cebd6e9eb27439cc1b342cdac3fbc5500222f9357bedf19657",
+        "night": "e979b9e67c81f3cebd6e9eb27439cc1b342cdac3fbc5500222f9357bedf19657",
+        "alphaMode": "alpha"
+      },
+      "geometry": {
+        "mode": "preserve",
+        "scale": 1.0,
+        "offsetX": 0.0,
+        "offsetY": 0.0
+      },
+      "day": {
+        "mode": "original",
+        "foreground": "#272727",
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "gamma": 1.0,
+        "threshold": 128,
+        "invert": false
+      },
+      "night": {
+        "mode": "original",
+        "foreground": "#d8d8d8",
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "gamma": 1.0,
+        "threshold": 128,
+        "invert": false
+      },
+      "backgrounds": {
+        "day": "transparent",
+        "night": "transparent"
+      }
+    },
+    "day": "e979b9e67c81f3cebd6e9eb27439cc1b342cdac3fbc5500222f9357bedf19657",
+    "night": "e979b9e67c81f3cebd6e9eb27439cc1b342cdac3fbc5500222f9357bedf19657"
+  },
+  "outputs": {
+    "app/src/main/res/mipmap/ic_plugin_center.png": {
+      "role": "ui-day"
+    },
+    "app/src/main/res/mipmap-night/ic_plugin_center.png": {
+      "role": "ui-night"
+    },
+    "app/src/main/res/raw/keep_plugin_center_icon.xml": {
+      "role": "keep-rule"
+    },
+    "app/src/main/res/values/icon_studio_backgrounds.xml": {
+      "role": "background-color",
+      "theme": "day"
+    },
+    "app/src/main/res/values-night/icon_studio_backgrounds.xml": {
+      "role": "background-color",
+      "theme": "night"
+    },
+    "app/src/main/res/raw/keep_icon_studio_background.xml": {
+      "role": "background-keep"
+    },
+    "app/src/main/res/mipmap/ic_icon_studio_application_foreground.png": {
+      "role": "adaptive-day"
+    },
+    "app/src/main/res/mipmap-night/ic_icon_studio_application_foreground.png": {
+      "role": "adaptive-night"
+    },
+    "app/src/main/res/mipmap/ic_icon_studio_application_monochrome.png": {
+      "role": "mono"
+    },
+    "app/src/main/res/mipmap-anydpi/ic_icon_studio_application.xml": {
+      "role": "application-adaptive"
+    },
+    "app/src/main/res/mipmap-night-anydpi/ic_icon_studio_application.xml": {
+      "role": "application-adaptive"
+    },
+    "app/src/main/res/raw/keep_icon_studio_application.xml": {
+      "role": "application-keep"
+    }
+  },
+  "assets": [
+    "e979b9e67c81f3cebd6e9eb27439cc1b342cdac3fbc5500222f9357bedf19657"
+  ],
+  "legacyGenerator": null,
+  "backgroundDefaults": {
+    "day": "transparent",
+    "night": "transparent"
+  },
+  "systemIcon": true,
+  "originalSources": {},
+  "systemIconMinSdk": 26,
+  "systemIconObsolete": [
+    "app/src/main/res/mipmap-anydpi-v26/ic_icon_studio_application.xml",
+    "app/src/main/res/mipmap-night-anydpi-v26/ic_icon_studio_application.xml",
+    "app/src/main/res/mipmap-night/ic_icon_studio_application.png",
+    "app/src/main/res/mipmap/ic_icon_studio_application.png"
+  ]
+}
