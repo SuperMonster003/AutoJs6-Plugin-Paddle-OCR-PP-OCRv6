@@ -116,6 +116,7 @@ Le script telecharge les assets ONNX officiels de PP-OCRv6, ou convertit des arc
 
 ###### 2026/11/04
 
+* `Correctif` AutoJs6 ne pouvait pas activer certaines variantes du plugin
 * `Amélioration` Les icônes des informations d'application Android utilisent les illustrations et les fonds clairs et sombres d'Icon Studio, en conservant les images transparentes du centre de plugins et les choix du lanceur
 
 # v1.0.4

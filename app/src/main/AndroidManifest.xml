@@ -16,14 +16,14 @@
 
         <meta-data
             android:name="org.autojs.plugin.WAKE_ACTIVITY"
-            android:value=".WakeActivity" />
+            android:value="io.github.supermonster003.autojs6.plugin.paddleocr.v6.WakeActivity" />
 
         <meta-data
             android:name="org.autojs.plugin.info.AUTHOR"
             android:value="@string/plugin_author" />
 
         <activity
-            android:name=".WakeActivity"
+            android:name="io.github.supermonster003.autojs6.plugin.paddleocr.v6.WakeActivity"
             android:excludeFromRecents="true"
             android:exported="true"
             android:finishOnTaskLaunch="true"
