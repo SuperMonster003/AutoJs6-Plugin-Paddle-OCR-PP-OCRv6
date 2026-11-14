@@ -161,7 +161,7 @@ Release 构建:
 .\gradlew.bat :app:assembleMediumRelease
 ```
 
-构建参数来自 `version.properties`, app 最低 SDK 为 26, 目标 SDK 为 36.
+构建参数来自 `version.properties`, app 最低 SDK 为 26, 目标 SDK 为 37.
 
 ******
 

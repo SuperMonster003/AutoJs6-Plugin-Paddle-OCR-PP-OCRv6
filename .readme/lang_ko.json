@@ -35,7 +35,7 @@
   "h5_for_more_release_history": "더 많은 릴리스 기록",
   "h3_build": "빌드",
   "text_release_build": "Release 빌드",
-  "p_build_params": "빌드 매개변수는 `version.properties`에서 가져옵니다. app 최소 SDK는 26이고 대상 SDK는 36입니다",
+  "p_build_params": "빌드 매개변수는 `version.properties`에서 가져옵니다. app 최소 SDK는 26이고 대상 SDK는 37입니다",
   "h3_resource_layout": "리소스 구조",
   "p_resource_layout": "`strings.xml`에는 현지화된 플러그인 설명이 포함됩니다; `plugin_instruction.md`에는 호스트에서 표시하는 사용 설명이 포함됩니다. README와 CHANGELOG는 `.python/generate_markdown.py`가 JSON 소스에서 생성합니다",
   "h3_links": "링크",

@@ -35,7 +35,7 @@
   "h5_for_more_release_history": "Больше истории выпусков",
   "h3_build": "Сборка",
   "text_release_build": "Release-сборка",
-  "p_build_params": "Параметры сборки берутся из `version.properties`; минимальный SDK app равен 26, целевой SDK равен 36",
+  "p_build_params": "Параметры сборки берутся из `version.properties`; минимальный SDK app равен 26, целевой SDK равен 37",
   "h3_resource_layout": "Структура Ресурсов",
   "p_resource_layout": "`strings.xml` содержит локализованные описания плагина; `plugin_instruction.md` содержит инструкции, отображаемые хостом. README и CHANGELOG генерируются из JSON-источников с помощью `.python/generate_markdown.py`",
   "h3_links": "Ссылки",

@@ -161,7 +161,7 @@ python scripts/prepare_ppocrv6_assets.py --profile medium
 .\gradlew.bat :app:assembleMediumRelease
 ```
 
-تأتي معلمات البناء من `version.properties`; الحد الأدنى لـ SDK في app هو 26 والـ SDK المستهدف هو 36.
+تأتي معلمات البناء من `version.properties`; الحد الأدنى لـ SDK في app هو 26 والـ SDK المستهدف هو 37.
 
 ******
 

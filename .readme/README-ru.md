@@ -161,7 +161,7 @@ Release-сборка:
 .\gradlew.bat :app:assembleMediumRelease
 ```
 
-Параметры сборки берутся из `version.properties`; минимальный SDK app равен 26, целевой SDK равен 36.
+Параметры сборки берутся из `version.properties`; минимальный SDK app равен 26, целевой SDK равен 37.
 
 ******
 

@@ -161,7 +161,7 @@ Compilación Release:
 .\gradlew.bat :app:assembleMediumRelease
 ```
 
-Los parametros de compilacion provienen de `version.properties`; el SDK minimo de la app es 26 y el SDK de destino es 36.
+Los parametros de compilacion provienen de `version.properties`; el SDK minimo de la app es 26 y el SDK de destino es 37.
 
 ******
 

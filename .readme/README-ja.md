@@ -161,7 +161,7 @@ Release ビルド:
 .\gradlew.bat :app:assembleMediumRelease
 ```
 
-ビルドパラメータは `version.properties` から取得されます. app の最小 SDK は 26, ターゲット SDK は 36 です.
+ビルドパラメータは `version.properties` から取得されます. app の最小 SDK は 26, ターゲット SDK は 37 です.
 
 ******
 

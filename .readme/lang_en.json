@@ -35,7 +35,7 @@
   "h5_for_more_release_history": "For more release history",
   "h3_build": "Build",
   "text_release_build": "Release build",
-  "p_build_params": "Build parameters come from `version.properties`; the app minimum SDK is 26 and target SDK is 36",
+  "p_build_params": "Build parameters come from `version.properties`; the app minimum SDK is 26 and target SDK is 37",
   "h3_resource_layout": "Resource Layout",
   "p_resource_layout": "`strings.xml` contains localized plugin descriptions; `plugin_instruction.md` contains usage instructions displayed by the host. README and CHANGELOG files are generated from JSON sources by `.python/generate_markdown.py`",
   "h3_links": "Links",

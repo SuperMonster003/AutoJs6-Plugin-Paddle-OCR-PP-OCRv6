@@ -161,7 +161,7 @@ Release 建置:
 .\gradlew.bat :app:assembleMediumRelease
 ```
 
-建置參數來自 `version.properties`, app 最低 SDK 為 26, 目標 SDK 為 36.
+建置參數來自 `version.properties`, app 最低 SDK 為 26, 目標 SDK 為 37.
 
 ******
 

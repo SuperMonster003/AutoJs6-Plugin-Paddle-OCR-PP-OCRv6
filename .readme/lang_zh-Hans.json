@@ -35,7 +35,7 @@
   "h5_for_more_release_history": "更多发行历史可参阅",
   "h3_build": "构建",
   "text_release_build": "Release 构建",
-  "p_build_params": "构建参数来自 `version.properties`, app 最低 SDK 为 26, 目标 SDK 为 36",
+  "p_build_params": "构建参数来自 `version.properties`, app 最低 SDK 为 26, 目标 SDK 为 37",
   "h3_resource_layout": "资源结构",
   "p_resource_layout": "`strings.xml` 提供插件描述本地化; `plugin_instruction.md` 提供宿主侧展示的插件使用说明. README 与 CHANGELOG 由 `.python/generate_markdown.py` 根据 JSON 源文件生成",
   "h3_links": "相关链接",

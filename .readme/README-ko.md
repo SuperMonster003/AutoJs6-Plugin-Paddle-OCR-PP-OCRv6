@@ -161,7 +161,7 @@ Release 빌드:
 .\gradlew.bat :app:assembleMediumRelease
 ```
 
-빌드 매개변수는 `version.properties`에서 가져옵니다. app 최소 SDK는 26이고 대상 SDK는 36입니다.
+빌드 매개변수는 `version.properties`에서 가져옵니다. app 최소 SDK는 26이고 대상 SDK는 37입니다.
 
 ******
 

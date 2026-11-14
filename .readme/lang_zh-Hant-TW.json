@@ -35,7 +35,7 @@
   "h5_for_more_release_history": "更多發行歷史可參閱",
   "h3_build": "建置",
   "text_release_build": "Release 建置",
-  "p_build_params": "建置參數來自 `version.properties`, app 最低 SDK 為 26, 目標 SDK 為 36",
+  "p_build_params": "建置參數來自 `version.properties`, app 最低 SDK 為 26, 目標 SDK 為 37",
   "h3_resource_layout": "資源結構",
   "p_resource_layout": "`strings.xml` 提供外掛描述在地化; `plugin_instruction.md` 提供宿主端展示的外掛使用說明. README 與 CHANGELOG 由 `.python/generate_markdown.py` 根據 JSON 來源檔產生",
   "h3_links": "相關連結",

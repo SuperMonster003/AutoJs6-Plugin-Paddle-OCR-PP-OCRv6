@@ -35,7 +35,7 @@
   "h5_for_more_release_history": "その他のリリース履歴",
   "h3_build": "ビルド",
   "text_release_build": "Release ビルド",
-  "p_build_params": "ビルドパラメータは `version.properties` から取得されます. app の最小 SDK は 26, ターゲット SDK は 36 です",
+  "p_build_params": "ビルドパラメータは `version.properties` から取得されます. app の最小 SDK は 26, ターゲット SDK は 37 です",
   "h3_resource_layout": "リソース構成",
   "p_resource_layout": "`strings.xml` にはローカライズされたプラグイン説明が含まれます; `plugin_instruction.md` にはホスト側で表示される使用説明が含まれます. README と CHANGELOG は `.python/generate_markdown.py` により JSON ソースから生成されます",
   "h3_links": "リンク",

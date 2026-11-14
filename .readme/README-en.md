@@ -161,7 +161,7 @@ Release build:
 .\gradlew.bat :app:assembleMediumRelease
 ```
 
-Build parameters come from `version.properties`; the app minimum SDK is 26 and target SDK is 36.
+Build parameters come from `version.properties`; the app minimum SDK is 26 and target SDK is 37.
 
 ******
 

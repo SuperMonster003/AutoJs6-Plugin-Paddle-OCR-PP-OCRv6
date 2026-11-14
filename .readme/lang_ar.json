@@ -35,7 +35,7 @@
   "h5_for_more_release_history": "لمزيد من سجل الإصدارات",
   "h3_build": "البناء",
   "text_release_build": "بناء Release",
-  "p_build_params": "تأتي معلمات البناء من `version.properties`; الحد الأدنى لـ SDK في app هو 26 والـ SDK المستهدف هو 36",
+  "p_build_params": "تأتي معلمات البناء من `version.properties`; الحد الأدنى لـ SDK في app هو 26 والـ SDK المستهدف هو 37",
   "h3_resource_layout": "بنية الموارد",
   "p_resource_layout": "يحتوي `strings.xml` على أوصاف المكون الإضافي المترجمة; ويحتوي `plugin_instruction.md` على تعليمات الاستخدام التي يعرضها المضيف. يتم إنشاء README و CHANGELOG من مصادر JSON بواسطة `.python/generate_markdown.py`",
   "h3_links": "الروابط",
