@@ -1,12 +1,41 @@
-Paddle OCR PP-OCRv6 は AutoJs6 の共有 OCR プラグインインターフェイスを通じてローカル文字検出と認識を提供します.
+Paddle OCR (PP-OCRv6) は, AutoJs6 のスクリプトのために画面や画像内の文字を認識します. 認識は端末上で完全にオフラインで行われます. 文字だけを取得することも, 各テキストの信頼度と位置も合わせて取得することもでき, 画面上の文字を探したり画像の内容を読み取ったりするのに使えます.
 
-プラグイン識別情報:
+### はじめに
 
-- action: `org.autojs.plugin.PADDLE_OCR`
-- engine: `paddle-ocr`
-- variant: `v6`
-- plugin ids: `paddle-ocr-pp-ocrv6-tiny`, `paddle-ocr-pp-ocrv6-small`, `paddle-ocr-pp-ocrv6-medium`
+1. AutoJs6 のプラグインセンターでこのプラグインが有効になっていることを確認します.
+2. スクリプトで `ocr.paddle()` を呼び出すと現在の画面を認識し, `ocr.paddle("画像のパス")` を呼び出すと画像ファイルを認識します. 例は下記を参照してください.
 
-`recognizeText` は認識したテキスト行を返します. `detect` はテキスト, 信頼度, 行境界, 四点座標, 時間メタデータを返します.
+### スクリプトでの使い方
 
-このプラグインはエンコード画像入力と raw `ARGB_8888` 画像バッファを受け付けます. Android 推奨デフォルトには `small`, 低性能端末と最速ローカル OCR には `tiny`, より大きいモデルアセットで高精度 OCR を行う場合は `medium` を使用します.
+現在の画面上の文字を認識し, 文字列の配列を返します (初回実行時にスクリーンキャプチャの権限を求めます):
+
+```js
+let texts = ocr.paddle();
+console.log(texts);
+```
+
+画像ファイル内の文字を認識します:
+
+```js
+let texts = ocr.paddle("./test.png");
+console.log(texts);
+```
+
+信頼度と位置も必要な場合は `detect` を使います. 各結果には文字, 信頼度, 矩形範囲が含まれます:
+
+```js
+let results = ocr.paddle.detect("./test.png");
+results
+    .filter((o) => o.confidence >= 0.8)
+    .forEach((o) => console.log(o.text, o.bounds));
+```
+
+- このプラグインには 3 つのバリアントがあります: Small (既定), Tiny (最速, ローエンド端末向け), Medium (高精度, モデルが大きい). 各バリアントはそれぞれ独立したプラグインです.
+- 複数の Paddle OCR プラグインがインストールされている場合, 既定で使うプラグインはこのプラグインの設定画面の "バリアント優先度" で調整できます. 呼び出し時に指定することもできます. 例: `ocr.paddle("./test.png", { variant: "v6", profile: "tiny" })`.
+
+### 動作要件
+
+- Android 8.0 以降, AutoJs6 6.8.0 以降.
+- 画面を認識するには, AutoJs6 にスクリーンキャプチャを許可する必要があります.
+
+認識範囲の指定や結果の絞り込みなど, その他の使い方は AutoJs6 ドキュメントの [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) の章を参照してください.

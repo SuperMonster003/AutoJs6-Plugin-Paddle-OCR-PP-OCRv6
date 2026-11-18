@@ -1,12 +1,41 @@
-Paddle OCR PP-OCRv6 通過 AutoJs6 共享 OCR 插件接口提供本地文字檢測和識別能力.
+Paddle OCR (PP-OCRv6) 為 AutoJs6 腳本識別螢幕或圖片中的文字, 識別在本機離線完成. 可以僅取得文字, 也可以同時取得每段文字的置信度與位置, 用於尋找介面上的文字或讀取圖片內容.
 
-插件身份:
+### 開始使用
 
-- action: `org.autojs.plugin.PADDLE_OCR`
-- engine: `paddle-ocr`
-- variant: `v6`
-- plugin ids: `paddle-ocr-pp-ocrv6-tiny`, `paddle-ocr-pp-ocrv6-small`, `paddle-ocr-pp-ocrv6-medium`
+1. 確認 AutoJs6 插件中心裏本插件已啟用.
+2. 在腳本中調用 `ocr.paddle()` 識別目前螢幕, 或調用 `ocr.paddle("圖片路徑")` 識別圖片檔案, 範例見下文.
 
-`recognizeText` 返回識別文本行. `detect` 返回文本, 置信度, 文本行邊界框, 四點坐標和耗時資訊.
+### 在腳本中使用
 
-插件支援編碼圖片輸入和 `ARGB_8888` 原始圖片緩衝區輸入. `small` 是 Android 推薦默認檔, `tiny` 面向低端設備和最快本地 OCR, `medium` 面向使用更大模型資產的高精度 OCR.
+識別目前螢幕上的文字, 傳回文字陣列 (首次運行時會請求截圖權限):
+
+```js
+let texts = ocr.paddle();
+console.log(texts);
+```
+
+識別圖片檔案中的文字:
+
+```js
+let texts = ocr.paddle("./test.png");
+console.log(texts);
+```
+
+需要置信度與位置時改用 `detect`, 每項結果包含文字, 置信度與矩形範圍:
+
+```js
+let results = ocr.paddle.detect("./test.png");
+results
+    .filter((o) => o.confidence >= 0.8)
+    .forEach((o) => console.log(o.text, o.bounds));
+```
+
+- 本插件有三個變體: Small (默認), Tiny (速度最快, 適合低階裝置), Medium (高精度, 模型較大). 每個變體是一個獨立的插件.
+- 安裝了多個 Paddle OCR 插件時, 默認使用的插件可以在本插件設定頁的 "變體優先級" 中調整; 也可以在調用時指定, 例如 `ocr.paddle("./test.png", { variant: "v6", profile: "tiny" })`.
+
+### 運行要求
+
+- Android 8.0 或更高版本, AutoJs6 6.8.0 或更高版本.
+- 識別螢幕時需要允許 AutoJs6 截圖.
+
+更多用法 (識別區域, 結果篩選等) 見 AutoJs6 文檔的 [光學字符識別 (OCR)](https://docs.autojs6.com/#/ocr) 章節.

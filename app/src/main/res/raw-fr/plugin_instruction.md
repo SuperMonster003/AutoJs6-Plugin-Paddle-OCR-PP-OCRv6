@@ -1,12 +1,41 @@
-Paddle OCR PP-OCRv6 fournit la detection et la reconnaissance de texte locales via l'interface de plugin OCR partagee d'AutoJs6.
+Paddle OCR (PP-OCRv6) reconnaît le texte affiché à l'écran ou contenu dans des images pour les scripts AutoJs6, entièrement hors ligne sur l'appareil. Il peut renvoyer le texte seul, ou aussi la confiance et la position de chaque fragment de texte, pour trouver du texte à l'écran ou lire le contenu d'images.
 
-Identite du plugin:
+### Prise en main
 
-- action: `org.autojs.plugin.PADDLE_OCR`
-- engine: `paddle-ocr`
-- variant: `v6`
-- plugin ids: `paddle-ocr-pp-ocrv6-tiny`, `paddle-ocr-pp-ocrv6-small`, `paddle-ocr-pp-ocrv6-medium`
+1. Vérifiez que ce plugin est activé dans le centre des plugins d'AutoJs6.
+2. Appelez `ocr.paddle()` dans un script pour reconnaître l'écran actuel, ou `ocr.paddle("chemin/vers/image")` pour reconnaître un fichier image; voir les exemples ci-dessous.
 
-`recognizeText` renvoie les lignes de texte reconnues. `detect` renvoie le texte, la confiance, les limites de ligne, les coordonnees quadrilaterales et les metadonnees de temps.
+### Utilisation dans les scripts
 
-Le plugin accepte les images encodees et les tampons d'image bruts `ARGB_8888`. Utilisez `small` comme profil Android recommande par defaut, `tiny` pour les appareils bas de gamme et l'OCR local le plus rapide, et `medium` pour un OCR plus precis avec des assets de modele plus grands.
+Reconnaître le texte de l'écran actuel et renvoyer un tableau de chaînes (la première exécution demande l'autorisation de capture d'écran):
+
+```js
+let texts = ocr.paddle();
+console.log(texts);
+```
+
+Reconnaître le texte d'un fichier image:
+
+```js
+let texts = ocr.paddle("./test.png");
+console.log(texts);
+```
+
+Utilisez `detect` lorsque la confiance et la position sont aussi nécessaires; chaque résultat contient le texte, sa confiance et son rectangle englobant:
+
+```js
+let results = ocr.paddle.detect("./test.png");
+results
+    .filter((o) => o.confidence >= 0.8)
+    .forEach((o) => console.log(o.text, o.bounds));
+```
+
+- Ce plugin existe en trois variantes: Small (par défaut), Tiny (la plus rapide, pour les appareils d'entrée de gamme) et Medium (haute précision, modèle plus volumineux). Chaque variante est un plugin distinct.
+- Lorsque plusieurs plugins Paddle OCR sont installés, celui utilisé par défaut se règle dans "Priorité de variante" sur l'écran des paramètres de ce plugin, ou s'indique à chaque appel, par exemple `ocr.paddle("./test.png", { variant: "v6", profile: "tiny" })`.
+
+### Prérequis
+
+- Android 8.0 ou version ultérieure et AutoJs6 6.8.0 ou version ultérieure.
+- La reconnaissance de l'écran nécessite d'autoriser AutoJs6 à capturer l'écran.
+
+Pour d'autres usages, comme les zones de reconnaissance et le filtrage des résultats, consultez le chapitre [Optical Character Recognition (OCR)](https://docs.autojs6.com/#/ocr) de la documentation AutoJs6.
