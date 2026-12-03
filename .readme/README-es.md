@@ -186,7 +186,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- Documentación de AutoJs6: https://docs.autojs6.com
+- Documentación de AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Proyecto oficial PaddleOCR: https://github.com/PaddlePaddle/PaddleOCR
 - Proyecto oficial PaddleX: https://github.com/PaddlePaddle/PaddleX
 
