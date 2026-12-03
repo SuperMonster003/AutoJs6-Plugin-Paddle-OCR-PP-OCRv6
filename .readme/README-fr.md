@@ -112,6 +112,13 @@ Le script telecharge les assets ONNX officiels de PP-OCRv6, ou convertit des arc
 
 ******
 
+# v1.0.6
+
+###### 2026/12/03
+
+* `Amélioration` Réécriture des instructions affichées dans le Centre des plugins en trois parties: prise en main, utilisation dans les scripts et prérequis
+* `Amélioration` Remplacement des liens vers autojs6.com par leurs adresses GitHub (ce domaine expire en mars 2027)
+
 # v1.0.5
 
 ###### 2026/11/04
@@ -125,17 +132,6 @@ Le script telecharge les assets ONNX officiels de PP-OCRv6, ou convertit des arc
 
 * `Correctif` Avertissements de lecture SDK XML v4 avec AGP 9.1 et contrôles d'alignement natif des APK déclenchés par erreur lors de l'assemblage des tests unitaires JVM, avec les plugins de compilation partagés 1.8.3
 * `Amélioration` compileSdk et targetSdk passent à 37 (Android 17) ; le comportement du plugin ne dépend pas de la nouvelle cible
-
-# v1.0.3
-
-###### 2026/09/13
-
-* `Correctif` Les informations de version et d'ABI du centre des plugins correspondent à l'APK installé
-* `Correctif` Les images encodées sont limitées à 64 MiB avec prise en charge des fichiers et des tubes
-* `Correctif` Les dates de version utilisent un format anglais uniforme
-* `Amélioration` Validation des versions, signatures et variantes complètes des APK avant la création des fichiers à télécharger
-* `Amélioration` Les images peuvent contenir jusqu'à 16777216 pixels; les tampons bruts sont limités à 64 MiB
-* `Amélioration` Étendre les ABI natives et les métadonnées du plugin à arm64-v8a, armeabi-v7a, x86 et x86_64, avec des APK universels et par ABI cohérents
 
 ##### Pour plus d'historique des versions
 
