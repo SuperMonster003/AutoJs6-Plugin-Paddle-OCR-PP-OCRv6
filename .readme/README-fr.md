@@ -114,7 +114,7 @@ Le script telecharge les assets ONNX officiels de PP-OCRv6, ou convertit des arc
 
 # v1.0.6
 
-###### 2026/12/03
+###### 2026/12/04
 
 * `Amélioration` Réécriture des instructions affichées dans le Centre des plugins en trois parties: prise en main, utilisation dans les scripts et prérequis
 * `Amélioration` Remplacement des liens vers autojs6.com par leurs adresses GitHub (ce domaine expire en mars 2027)
